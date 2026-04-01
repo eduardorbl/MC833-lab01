@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+dados_de_persistencia/
+main.aux
+main.out
+main.log
+main.pdf
